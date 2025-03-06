@@ -22,7 +22,7 @@ export class CompanyRegisterDTO {
     avatar?: Express.Multer.File;
 
     @IsOptional()
-    cover?: Express.Multer.File;;
+    cover?: Express.Multer.File;
 
     @IsString()
     @IsNotEmpty()
