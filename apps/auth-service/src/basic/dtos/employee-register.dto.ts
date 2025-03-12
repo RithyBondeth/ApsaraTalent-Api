@@ -29,9 +29,6 @@ export class EmployeeRegisterDTO {
     @IsOptional()
     gender?: EGender;
 
-    @IsOptional()
-    avatar?: Express.Multer.File;
-
     @IsString()
     @IsNotEmpty()
     job: string;
